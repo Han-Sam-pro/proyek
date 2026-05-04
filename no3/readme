@@ -1,0 +1,22 @@
+---
+# Manajemen Inventaris Gudang
+
+## Deskripsi Masalah
+Gudang e-commerce menyimpan ribuan barang. Anda perlu membuat sistem untuk mengurutkan barang dan mencarinya dengan cepat (menggunakan **Merge Sort / Quick Sort** dan **Binary Search**).
+
+## Langkah pengerjaan
+1. Buat class `Product` yang mengimplementasikan interface `Comparable` (untuk membandingkan harga atau ID).
+2. Atribut `Product`: `sku` (String), `name` (String), `price` (double), `stock` (int).
+3. Buat class `InventoryManager` yang mengelola array/list dari `Product`.
+
+## Method yang Harus Diimplementasikan
+- `addProduct(Product p)`: Menambahkan produk.
+- `sortByPrice(boolean ascending)`: Mengurutkan produk berdasarkan harga.
+- `searchBySKU(String sku)`: Mencari produk menggunakan **Binary Search** (pastikan data diurutkan berdasarkan SKU terlebih dahulu sebelum mencari).
+
+## Contoh Output
+```text
+[Data] P1(Rp 10.000), P2(Rp 50.000), P3(Rp 5.000)
+[Action] sortByPrice(true)
+[Output] P3, P1, P2
+[Action] searchBySKU("P2") -> Ditemukan: P2, Harga: Rp 50.000, Stok: 10

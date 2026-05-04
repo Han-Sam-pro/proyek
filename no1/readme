@@ -1,0 +1,22 @@
+# Sistem Antrean Tiket Bioskop
+
+## Deskripsi Masalah
+Anda diminta untuk membuat sistem simulasi antrean pembelian tiket bioskop. Sistem ini harus menerapkan struktur data **Queue (Antrean)** menggunakan prinsip Pemrograman Berbasis Objek (OOP).
+
+## Langkah mengerjakan:
+1. Buat class `Customer` dengan atribut *private*: `id` (string), `nama` (string), dan `jenisTiket` (Reguler/VIP).
+2. Buat class `TicketQueue` yang membungkus struktur data antrean (bisa menggunakan Array atau LinkedList di belakang layar).
+3. Terapkan prinsip **Encapsulation**: Antrean tidak boleh diakses langsung dari luar class `TicketQueue`.
+
+## Method yang Harus Diimplementasikan
+- `enqueue(Customer c)`: Menambahkan pelanggan ke antrean. Pelanggan VIP memiliki prioritas untuk masuk ke antrean khusus (buat 2 antrean di dalam class jika perlu).
+- `dequeue()`: Memanggil pelanggan untuk dilayani (mengeluarkan dari antrean).
+- `peek()`: Melihat pelanggan yang berada di paling depan tanpa mengeluarkannya.
+- `isEmpty()`: Mengecek apakah antrean kosong.
+
+## Contoh Output
+```text
+[Input] enqueue("C01", "Budi", "Reguler")
+[Input] enqueue("C02", "Siti", "VIP")
+[Action] dequeue() -> Output: Melayani Siti (VIP)
+[Action] dequeue() -> Output: Melayani Budi (Reguler)

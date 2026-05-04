@@ -1,0 +1,24 @@
+---
+# Playlist Musik Interaktif
+
+## Deskripsi Masalah
+Buatlah aplikasi pemutar musik sederhana. Karena pengguna sering kali ingin memutar lagu ke depan (*next*) dan ke belakang (*previous*), struktur data yang paling tepat adalah **Doubly Linked List**.
+
+## Langkah pengerjaan:
+1. Buat class `Song` (sebagai Node) dengan atribut: `title`, `artist`, `duration`, `nextSong`, dan `prevSong`.
+2. Buat class `MusicPlayer` yang mengelola `Song` tersebut.
+3. Gunakan **Encapsulation** dengan menyediakan method *getter* dan *setter* yang sesuai.
+
+## Method yang Harus Diimplementasikan
+- `addSong(title, artist, duration)`: Menambahkan lagu ke akhir playlist.
+- `playNext()`: Berpindah ke lagu selanjutnya. Jika di ujung, kembali ke lagu pertama (Circular option).
+- `playPrevious()`: Berpindah ke lagu sebelumnya.
+- `displayCurrentSong()`: Menampilkan lagu yang sedang diputar.
+
+## Contoh Output
+```text
+Menambahkan: "Bohemian Rhapsody" - Queen
+Menambahkan: "Shape of You" - Ed Sheeran
+Memutar: "Bohemian Rhapsody"
+[Action] playNext() -> Memutar: "Shape of You"
+[Action] playPrevious() -> Memutar: "Bohemian Rhapsody"

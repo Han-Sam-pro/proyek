@@ -1,0 +1,20 @@
+---
+Manajemen Antrian Rumah Sakit
+---
+## Sistem manajemen antrian pasien rumah sakit menggunakan struktur data Doubly Linked List. 
+Setiap pasien direpresentasikan sebagai node yang dapat ditambah, dihapus, dan dipindahkan berdasarkan prioritas.
+Struktur:
+src/
+├── model/
+│ ├── Pasien.java // entitas pasien
+│ └── Node.java // node linked list
+├── struktur/
+│ └── AntrianLinkedList.java
+└── main/
+    └── Main.java
+
+Output yang diharapkan:
+Antrian saat ini:
+[001] Budi  - Prioritas: 3
+[002] Sari  - Prioritas: 5 (DARURAT)
+Pasien dipanggil: Sari (prioritas tertinggi)

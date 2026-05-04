@@ -1,0 +1,19 @@
+---
+Kalkulator Ekspresi Matematika
+---
+Aplikasi kalkulator yang mengubah ekspresi infix (3 + 4 * 2) ke postfix (3 4 2 * +) menggunakan Stack, lalu mengevaluasinya. Memanfaatkan generic class agar Stack dapat digunakan untuk berbagai tipe data.
+
+## Struktur:
+src/
+├── struktur/
+│ └── Stack.java // generic stack
+├── logika/
+│ ├── KonversiInfix.java
+│ └── EvaluasiPostfix.java
+└── main/
+    └── Main.java
+    
+outut:
+Input infix   : 3 + 4 * 2
+Postfix       : 3 4 2 * +
+Hasil evaluasi: 11.0
